@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bd.edu.seu.journeythroughfx.RegisterController">
+   <children>
+      <Label layoutX="211.0" layoutY="28.0" text="Registration" textFill="#00067e">
+         <font>
+            <Font name="Droid Sans Bold" size="30.0" />
+         </font>
+      </Label>
+      <Label layoutX="133.0" layoutY="64.0" text="Name">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <TextField fx:id="nameFeild" layoutX="132.0" layoutY="86.0" prefHeight="26.0" prefWidth="333.0" promptText="Enter Your Name" />
+      <PasswordField fx:id="passFeild" layoutX="133.0" layoutY="218.0" prefHeight="26.0" prefWidth="334.0" promptText="Enter Your Password" />
+      <Label layoutX="134.0" layoutY="130.0" text="Email">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <TextField fx:id="emaiFeild" layoutX="133.0" layoutY="152.0" prefHeight="26.0" prefWidth="333.0" promptText="Enter Your Email" />
+      <Label layoutX="133.0" layoutY="196.0" text="Password">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <PasswordField fx:id="confirmPassFeild" layoutX="132.0" layoutY="286.0" prefHeight="26.0" prefWidth="334.0" promptText="Confirm Your Password" />
+      <Label layoutX="132.0" layoutY="264.0" text="Confirm Password">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Button layoutX="145.0" layoutY="331.0" mnemonicParsing="false" onAction="#registerEvent" prefHeight="36.0" prefWidth="308.0" text="Register" />
+      <Label fx:id="samePassError" layoutX="201.0" layoutY="367.0" prefHeight="18.0" prefWidth="197.0" textFill="RED" />
+      <Label fx:id="nameError" layoutX="133.0" layoutY="112.0" prefHeight="18.0" prefWidth="197.0" textFill="RED" />
+      <Label fx:id="emailError" layoutX="133.0" layoutY="178.0" prefHeight="18.0" prefWidth="197.0" textFill="RED" />
+      <Label fx:id="passError" layoutX="133.0" layoutY="246.0" prefHeight="18.0" prefWidth="197.0" textFill="RED" />
+      <Label fx:id="confirmPassError" layoutX="133.0" layoutY="312.0" prefHeight="18.0" prefWidth="197.0" textFill="RED" />
+   </children>
+</AnchorPane>
